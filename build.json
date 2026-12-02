@@ -1,0 +1,23 @@
+{
+ "articles": {},
+ "base_url": "https://yanagi-uchi.github.io/vpn-spec-notes",
+ "build_id": "9b437a266c49a729",
+ "env": "PUBLIC",
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "404.html": "e34aa608bddfda3376b362496da3550789f45a7dcd96e03c634c4fbb117b0e76",
+  "about/index.html": "af46ff3ff21d843da1a51ca210ec0b4273fb32cd51f15a15da4f560e1d8410e2",
+  "ad-policy/index.html": "1db44daa03fc09026995858e0c803aea226daed983eadb967aae166ea30ed83b",
+  "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
+  "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
+  "assets/t.js": "5130daffccc7f84a91118910efb4c5afa31111276859fe9e5a37981cd0f9a2d0",
+  "changelog/index.html": "ca01c997f6fa1e21b52ed5f1c7e9bc84dc1dfe9cb97b63242206f649b1f2a157",
+  "index.html": "9eaa45a1dc5af123ad679e7efe3c58022bfb465fd122e5411e90da3e688b701e",
+  "privacy/index.html": "1726f9c0047937e1dc3aa6982f73c663b1b477560a71a05cef267a65a30fd5ea",
+  "robots.txt": "4d8d6126a54e276f2c6f5790556019eb279351a5df7f0de3a2756f0833406e1c",
+  "sitemap.xml": "4d699aa268fe5458add0e8c1bc16843d20efdca63a8f42e53100e7b5e83952c0"
+ },
+ "schema": "affiliate-desk-build/1",
+ "site_id": "vpn",
+ "tools": []
+}
