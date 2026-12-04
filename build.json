@@ -74,7 +74,7 @@
     ],
     [
      "expressvpn",
-     "NONE"
+     "APPROVED"
     ],
     [
      "protonvpn",
@@ -182,11 +182,11 @@
     ],
     [
      "millenvpn",
-     "NONE"
+     "APPROVED"
     ],
     [
      "expressvpn",
-     "NONE"
+     "APPROVED"
     ],
     [
      "protonvpn",
@@ -211,15 +211,15 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/vpn-spec-notes",
- "build_id": "0c9e1361cdaeb17e",
+ "build_id": "ce5baa5f20c52eb5",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "62114a9fbd7d73e6528d47cc60301583a5ef33b468dcb54a32118f5659fd5419",
-  "a/vpn-nolog-audit-compare/index.html": "e9153cc0c1f91a8daa9774b59a8672dd6a4dcbd153e90269774f63fe18ecb28b",
-  "a/vpn-simultaneous-devices-family/index.html": "541d55722c4835f65ba06b0a1ef851c9eb87d91abe966188ef7362cf6dc13f93",
+  "a/vpn-nolog-audit-compare/index.html": "5ada179dbec39f509a9851c2738c4fae94c527b8636978f51406ed3c073c7013",
+  "a/vpn-simultaneous-devices-family/index.html": "871fd777ef7cf455c6694fc984893c45c2d5b8d4f3ddb82de797487d426010a0",
   "about/index.html": "b94aea9918db42eadb57c33c11d467a1aed50b9666462d1f04d73e864a0c4d25",
-  "ad-policy/index.html": "928c7bd8f187b66593589871f3e33968bbe111b40ce1ec24172b2f821e0d3a59",
+  "ad-policy/index.html": "28bad62c004007bea7cd223c9b7c23da90281934cd52854bfc02a4a12cc7666c",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
