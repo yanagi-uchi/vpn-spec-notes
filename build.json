@@ -378,14 +378,14 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/vpn-spec-notes",
- "build_id": "56d95bce60f9bcad",
+ "build_id": "2bec547066bd7c78",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "53b5289c6853b921299c37697e5a8c1990b8c86e994d6098639d05c6fe415ee0",
-  "a/vpn-nolog-audit-compare/index.html": "873178a720752b8784c0619a65efacfad046fe66e2dc4f7c5a4c2e9c21bcb123",
-  "a/vpn-protocols-wireguard-openvpn-ikev2/index.html": "1851ef7a4bab49c7dfaf0d7e657430d5b09571b061645c2b06aa88c56cba91ab",
-  "a/vpn-simultaneous-devices-family/index.html": "41d54524fc9cc4bfb1238e798f289807738563978c4805cfbd3cb02b295affb4",
+  "a/vpn-nolog-audit-compare/index.html": "b104103bf333012cb6d12700b36709970bf023224578bdd927e22bf4e6db0bae",
+  "a/vpn-protocols-wireguard-openvpn-ikev2/index.html": "6b267295a01094627f050b5cd73d9db5b5ec023346b4b5d7c97cef2c4e2610f6",
+  "a/vpn-simultaneous-devices-family/index.html": "0f9d64939ea77dede79540ee7597a5fead408329369559024c449194f26c28b6",
   "about/index.html": "ecb3894c4888c2369f453450999ad198a20799314c47f5d681b065463a15f8c8",
   "ad-policy/index.html": "a6c2380fa96144fc282e905c87e6e29cb81233788c030634ae3fca47e8c8a260",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
