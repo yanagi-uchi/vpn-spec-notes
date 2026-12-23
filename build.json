@@ -1084,18 +1084,99 @@
     "mullvad-app-2024"
    ],
    "url_path": "a/vpn-audit-findings-severity-fix-check/"
+  },
+  "vpn-009": {
+   "cited": [
+    "expressvpn-audits-kb",
+    "surfshark-kpmg-2026",
+    "surfshark-deloitte-2025",
+    "expressvpn-kpmg-2025",
+    "expressvpn-pwc-2019",
+    "proton-nolog",
+    "mullvad-infra-2024",
+    "mullvad-infra-2023",
+    "mullvad-infra-2022",
+    "mullvad-infra-2020",
+    "mullvad-infra-2022",
+    "mullvad-infra-2023",
+    "mullvad-infra-2024",
+    "mullvad-servers",
+    "surfshark-kpmg-2026",
+    "surfshark-kpmg-2026",
+    "expressvpn-kpmg-2025",
+    "expressvpn-kpmg-2025",
+    "mullvad-infra-2024",
+    "mullvad-infra-2024",
+    "proton-nolog",
+    "proton-nolog",
+    "mullvad-infra-2024",
+    "surfshark-kpmg-2026",
+    "surfshark-servers",
+    "surfshark-deloitte-2025",
+    "expressvpn-trustedserver",
+    "expressvpn-kpmg-2025",
+    "proton-nolog",
+    "mullvad-server-help",
+    "proton-nolog",
+    "proton-nolog",
+    "surfshark-servers",
+    "expressvpn-trustedserver",
+    "mullvad-server-help",
+    "expressvpn-trustedserver",
+    "surfshark-kpmg-2026",
+    "expressvpn-kpmg-2025",
+    "mullvad-infra-2024"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "mullvad",
+     "NONE"
+    ],
+    [
+     "surfshark",
+     "NONE"
+    ],
+    [
+     "expressvpn",
+     "APPROVED"
+    ],
+    [
+     "protonvpn",
+     "NONE"
+    ]
+   ],
+   "path": "a/vpn-nolog-audit-sample-servers-date/index.html",
+   "sources": [
+    "mullvad-infra-2020",
+    "mullvad-infra-2022",
+    "mullvad-infra-2023",
+    "mullvad-infra-2024",
+    "mullvad-servers",
+    "mullvad-server-help",
+    "surfshark-kpmg-2026",
+    "surfshark-deloitte-2025",
+    "surfshark-servers",
+    "expressvpn-kpmg-2025",
+    "expressvpn-pwc-2019",
+    "expressvpn-trustedserver",
+    "expressvpn-audits-kb",
+    "proton-nolog"
+   ],
+   "url_path": "a/vpn-nolog-audit-sample-servers-date/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/vpn-spec-notes",
- "build_id": "51c3f649a7c9ac0e",
+ "build_id": "8fd3bfd1149e02f5",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "53b5289c6853b921299c37697e5a8c1990b8c86e994d6098639d05c6fe415ee0",
   "a/password-manager-length-passphrase-plan-calc/index.html": "1ef98c77eead9a80f159ce1bf71d1b157e1b1d54c59e20c023b5909f88404ec9",
   "a/public-wifi-vpn-official-guidance/index.html": "34f5395222ea9dc9b7454bc3114a6f215e7ae69f8b3db4cb2d3cce50ef4db891",
-  "a/vpn-audit-findings-severity-fix-check/index.html": "5cbe8fadc878f73141c4be3b566d3afbdcd09a31b5f9e496b4b9879facc9c8b6",
+  "a/vpn-audit-findings-severity-fix-check/index.html": "34364827cbc4d3d9546f3e718b1f66f230a1ff7a039531881ab83a5406f90f89",
   "a/vpn-nolog-audit-compare/index.html": "ec5332ee86dc68165ad143862b4e40cbd47603af87551b02c665308e2d72ad35",
+  "a/vpn-nolog-audit-sample-servers-date/index.html": "413dc3c316a80d9ba26c07eaed50851c7b35608d3c649c32a196ae7429e574c4",
   "a/vpn-nolog-policy-wording-vs-audit-scope/index.html": "482c92d4fa0afa299809771807a3d38c455b09b869d1f8721a6bc32c16c4e682",
   "a/vpn-osusume-refund-deadline-operator-servers/index.html": "12a6ed36a67bca27c7dc98fc7f87dc4639de50885c4eee0865322875e186f7f5",
   "a/vpn-protocols-wireguard-openvpn-ikev2/index.html": "c7a84b92f7f1423f8c1654e682996e905544d4e4bcc2790cfec7442c7530a806",
@@ -1105,11 +1186,11 @@
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
-  "changelog/index.html": "4951cdd17ac74f3786a70d921cb351820189daa0a9ebf671ba73049984d84c37",
-  "index.html": "1a47dd64c4d2f63a7e140481874b843e2d8a1fe5a19d66a74fc2a770ec1be455",
+  "changelog/index.html": "7785d5cb8df6e6210da2b2b41a87e86c3150a30fc36eb000126567c7a554ebbe",
+  "index.html": "dff90be8566f9f244f5e3d80cda65d870c53d760d3889d226c04b9105d7a5ac9",
   "privacy/index.html": "0e2c6a5582eb99be8bf781ee0eaca052971b2872ea482a5eedb5513344f267ae",
   "robots.txt": "4d8d6126a54e276f2c6f5790556019eb279351a5df7f0de3a2756f0833406e1c",
-  "sitemap.xml": "fda8640c8e60a8cc4d47370d9e9923bd1117db415c3ec226d0225fa4cf542dc1"
+  "sitemap.xml": "be92c56611e978d395e6f7a55038f4bcfc42b3c695ba2cab996c1b582cdaf52d"
  },
  "prices": null,
  "schema": "affiliate-desk-build/1",
