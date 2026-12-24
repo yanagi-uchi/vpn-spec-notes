@@ -1167,7 +1167,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/vpn-spec-notes",
- "build_id": "7e54b986dcae9244",
+ "build_id": "0670872088646410",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1184,8 +1184,8 @@
   "about/index.html": "ecb3894c4888c2369f453450999ad198a20799314c47f5d681b065463a15f8c8",
   "ad-policy/index.html": "ff51dc7dbf24bec0da397180e552eb7b49fa51b98e64bf679f5e6890b322bc71",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/style.css": "40b902d89ff1ad9a5005e024dfdf25771b3d4886a7955d4d0b68d24f4e978b5c",
-  "assets/t.js": "44129bf950c13b764e6a06b8af228e9916c7dbf59b4f7bf95144af752b2002b6",
+  "assets/style.css": "cfae7189e4659faecf3f59ff7ed9db174b809cd049b807ec2a3fbc3938ce5173",
+  "assets/t.js": "bbb9b3dc1ad91f5e94719cbbaad4611cd262d2873c26f0f8d92309b2689b3f23",
   "changelog/index.html": "7785d5cb8df6e6210da2b2b41a87e86c3150a30fc36eb000126567c7a554ebbe",
   "index.html": "dff90be8566f9f244f5e3d80cda65d870c53d760d3889d226c04b9105d7a5ac9",
   "privacy/index.html": "0e2c6a5582eb99be8bf781ee0eaca052971b2872ea482a5eedb5513344f267ae",
