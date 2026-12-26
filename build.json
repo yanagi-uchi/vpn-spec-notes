@@ -1222,34 +1222,121 @@
     "proton-opensource"
    ],
    "url_path": "a/proton-vpn-no-logs-audit-official-check/"
+  },
+  "vpn-011": {
+   "cited": [
+    "expressvpn-simultaneous",
+    "proton-plans",
+    "mullvad-app",
+    "surfshark-devices",
+    "millenvpn-devices",
+    "surfshark-pricing",
+    "expressvpn-chrome-uae",
+    "proton-extensions",
+    "expressvpn-aircove",
+    "proton-setup-guide",
+    "mullvad-ios",
+    "expressvpn-simultaneous",
+    "proton-plans",
+    "mullvad-app",
+    "proton-extensions",
+    "proton-extensions",
+    "expressvpn-chrome-uae",
+    "expressvpn-simultaneous",
+    "proton-router",
+    "proton-router",
+    "millenvpn-env",
+    "mullvad-app",
+    "mullvad-app",
+    "mullvad-ios",
+    "proton-auth-fail",
+    "proton-plans",
+    "expressvpn-simultaneous",
+    "mullvad-app",
+    "proton-plans",
+    "proton-router",
+    "surfshark-devices",
+    "surfshark-pricing",
+    "surfshark-devices",
+    "millenvpn-devices",
+    "millenvpn-devices",
+    "millenvpn-env",
+    "millenvpn-env",
+    "surfshark-devices",
+    "proton-extensions",
+    "mullvad-app",
+    "millenvpn-env"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "expressvpn",
+     "APPROVED"
+    ],
+    [
+     "millenvpn",
+     "APPROVED"
+    ],
+    [
+     "surfshark",
+     "NONE"
+    ],
+    [
+     "protonvpn",
+     "NONE"
+    ],
+    [
+     "mullvad",
+     "NONE"
+    ]
+   ],
+   "path": "a/vpn-daisu-kazoekata-slot-calc/index.html",
+   "sources": [
+    "expressvpn-simultaneous",
+    "expressvpn-chrome-uae",
+    "expressvpn-aircove",
+    "proton-plans",
+    "proton-extensions",
+    "proton-setup-guide",
+    "proton-router",
+    "proton-auth-fail",
+    "mullvad-app",
+    "mullvad-ios",
+    "surfshark-devices",
+    "surfshark-pricing",
+    "millenvpn-devices",
+    "millenvpn-env"
+   ],
+   "url_path": "a/vpn-daisu-kazoekata-slot-calc/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/vpn-spec-notes",
- "build_id": "6ff221612cebe21f",
+ "build_id": "6cd20ca2dcd07312",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "53b5289c6853b921299c37697e5a8c1990b8c86e994d6098639d05c6fe415ee0",
   "a/password-manager-length-passphrase-plan-calc/index.html": "5837a9e21572d193ca34bcf9e9ca042cdef58edd2eef112e013e2fac1a87169b",
   "a/proton-vpn-no-logs-audit-official-check/index.html": "9a18ba509aa6a01981de5ad112164ac059209d6a660cf81e2ce6663b68bd9dfd",
-  "a/public-wifi-vpn-official-guidance/index.html": "0272785cfd0449954d703a4d5cb3f5c97bbac2e75404612aadf112914b50b9bd",
+  "a/public-wifi-vpn-official-guidance/index.html": "7012333a0617d870e55ab0c1156c15cf776c8d74aae6e6e4c5e7aab3ca9d35d3",
   "a/vpn-audit-findings-severity-fix-check/index.html": "eeb0a5728d67d20b58183f2780679000624bb7448b813bbbd19a0b58a8d43829",
+  "a/vpn-daisu-kazoekata-slot-calc/index.html": "16936b0e65ed0f029824f104b5b86600e4f5ebe5b2e97816977fa3fa41a49da2",
   "a/vpn-nolog-audit-compare/index.html": "67874ed8adba68ef06d017d67394223d81f26b2c586d0f900d11ed1df8477b23",
   "a/vpn-nolog-audit-sample-servers-date/index.html": "5d9a0ba0ba6f4451b9c55be7d0ca51994b8f4c5aeadbd768aa62813c8651aa99",
   "a/vpn-nolog-policy-wording-vs-audit-scope/index.html": "7c1625abda10fc790c17ecbf0b2d8886891d0fdab540c78b90b3c0e7c1ebeedd",
-  "a/vpn-osusume-refund-deadline-operator-servers/index.html": "702748a906c4a707f79428ecda0e68934880fee5f0ab6eb546231e76c89b74f1",
+  "a/vpn-osusume-refund-deadline-operator-servers/index.html": "bbba30481ff45b6fa88520d7a097e0e7084d7d8b69b6390b6bea904d99420e16",
   "a/vpn-protocols-wireguard-openvpn-ikev2/index.html": "4eaf8ca94d120a6ef86f4446db8a655a37631d89246ae329e643cf5dcfdff29a",
-  "a/vpn-simultaneous-devices-family/index.html": "c56d89da5878c650a7618a9dd8b71ea1a0be0bd7e40d99f6fe2823f821d1f89f",
+  "a/vpn-simultaneous-devices-family/index.html": "c5829f7f0b4944be457b11f69a6187a343484617f5876c3f625c385dc8ae552a",
   "about/index.html": "ecb3894c4888c2369f453450999ad198a20799314c47f5d681b065463a15f8c8",
   "ad-policy/index.html": "6b1428162daa333228b1801eceeef5cd6be28ad54d3b0847ad309434783b47ec",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cfae7189e4659faecf3f59ff7ed9db174b809cd049b807ec2a3fbc3938ce5173",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
-  "changelog/index.html": "cae330521c5b49958187438cc6dc425fa28e2bad99749264f894648701ba3c71",
-  "index.html": "e0935fef1f08d14d4f78683a91c89e69c26290f168a18f55d263557ba16920b7",
+  "changelog/index.html": "a79eaed9a53e4014a4c6f29083682fbb6cc8347b4fa609fd739652a49ddf6b7e",
+  "index.html": "2eeac893c9c2f8ba963b1ef3f2691180bf178bb6f3a7e54ba9c64e8f2a7f58ac",
   "privacy/index.html": "0e2c6a5582eb99be8bf781ee0eaca052971b2872ea482a5eedb5513344f267ae",
   "robots.txt": "4d8d6126a54e276f2c6f5790556019eb279351a5df7f0de3a2756f0833406e1c",
-  "sitemap.xml": "735c84a12987b7bab6dd0314fcad3e74b84424f230c8278debe1481c12cac183"
+  "sitemap.xml": "c5682352b58bbdb0805ff7cdb81e4b28a5defddc3086b98cf233f0e56745ca22"
  },
  "prices": null,
  "schema": "affiliate-desk-build/1",
