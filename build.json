@@ -1311,7 +1311,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/vpn-spec-notes",
- "build_id": "6cd20ca2dcd07312",
+ "build_id": "bfee7587d08e3272",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1320,7 +1320,7 @@
   "a/proton-vpn-no-logs-audit-official-check/index.html": "9a18ba509aa6a01981de5ad112164ac059209d6a660cf81e2ce6663b68bd9dfd",
   "a/public-wifi-vpn-official-guidance/index.html": "7012333a0617d870e55ab0c1156c15cf776c8d74aae6e6e4c5e7aab3ca9d35d3",
   "a/vpn-audit-findings-severity-fix-check/index.html": "eeb0a5728d67d20b58183f2780679000624bb7448b813bbbd19a0b58a8d43829",
-  "a/vpn-daisu-kazoekata-slot-calc/index.html": "16936b0e65ed0f029824f104b5b86600e4f5ebe5b2e97816977fa3fa41a49da2",
+  "a/vpn-daisu-kazoekata-slot-calc/index.html": "018c3b89c746b17a45f5881c662e2e3ed636aad049d8f826fdded964bdcd037c",
   "a/vpn-nolog-audit-compare/index.html": "67874ed8adba68ef06d017d67394223d81f26b2c586d0f900d11ed1df8477b23",
   "a/vpn-nolog-audit-sample-servers-date/index.html": "5d9a0ba0ba6f4451b9c55be7d0ca51994b8f4c5aeadbd768aa62813c8651aa99",
   "a/vpn-nolog-policy-wording-vs-audit-scope/index.html": "7c1625abda10fc790c17ecbf0b2d8886891d0fdab540c78b90b3c0e7c1ebeedd",
@@ -1332,11 +1332,11 @@
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cfae7189e4659faecf3f59ff7ed9db174b809cd049b807ec2a3fbc3938ce5173",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
-  "changelog/index.html": "a79eaed9a53e4014a4c6f29083682fbb6cc8347b4fa609fd739652a49ddf6b7e",
-  "index.html": "2eeac893c9c2f8ba963b1ef3f2691180bf178bb6f3a7e54ba9c64e8f2a7f58ac",
+  "changelog/index.html": "51d15a83eb11344083959b45a2209d51e4fa3dd8533d783869dd8298f697c0aa",
+  "index.html": "785b98879e5cf4d1e74493dc72bf260db683e51a52eff3661a71df9a935a2c39",
   "privacy/index.html": "0e2c6a5582eb99be8bf781ee0eaca052971b2872ea482a5eedb5513344f267ae",
   "robots.txt": "4d8d6126a54e276f2c6f5790556019eb279351a5df7f0de3a2756f0833406e1c",
-  "sitemap.xml": "c5682352b58bbdb0805ff7cdb81e4b28a5defddc3086b98cf233f0e56745ca22"
+  "sitemap.xml": "bf53cecc49f2299eba36f1ed20acaab75c36cdfbc056cdec06d157c0069139aa"
  },
  "prices": null,
  "schema": "affiliate-desk-build/1",
